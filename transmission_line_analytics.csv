@@ -1,0 +1,8 @@
+Transmission Line,Normal Utilization (%),Damaged Utilization (%),Restored Utilization (%)
+Power Station - Substation A,90.0,,
+Power Station - Substation B,0.0,,90.0
+Substation A - Substation B,100.0,0.0,50.0
+Substation A - Area 1,60.0,0.0,60.0
+Substation B - Substation C,85.71428571428571,0.0,85.71428571428571
+Substation C - Area 2,70.0,0.0,70.0
+Substation C - Area 3,50.0,0.0,50.0

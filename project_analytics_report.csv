@@ -1,0 +1,4 @@
+Scenario,Electricity Supplied (MW),Unserved Electricity (MW)
+Normal Grid,90,0
+Damaged Grid,0,90
+Restored Grid,90,0

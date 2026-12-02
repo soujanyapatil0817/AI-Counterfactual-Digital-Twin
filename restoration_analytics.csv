@@ -1,0 +1,14 @@
+Metric,Value
+Total Demand,90.0
+Original Supply,90.0
+Damaged Supply,0.0
+Restored Supply,90.0
+Power Lost,90.0
+Power Recovered,90.0
+Total Failed Lines,2.0
+Restored Lines,1.0
+Remaining Failed Lines,1.0
+Power Recovery Percentage,100.0
+Restoration Success Rate,50.0
+Reliability Before Restoration,0.0
+Reliability After Restoration,100.0
